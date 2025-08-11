@@ -5,6 +5,9 @@ This project is a **Professional & Clean Responsive Testimonial Slider Page** bu
 It showcases client or intern reviews with smooth sliding animations, responsive design, and interactive controls.
 
 ---
+## 🌐 Live Demo
+[View Live Site](https://sheeraz-engineer.github.io/Testimonials-Slider/)
+
 
 ## 🎯 Features
 - **Clean, modern design** with Google Fonts and responsive layout
@@ -19,62 +22,50 @@ It showcases client or intern reviews with smooth sliding animations, responsive
 ---
 
 ## 🛠️ Tech Stack
-- **HTML5** for structure
-- **CSS3** for styling & responsiveness
-- **JavaScript (Vanilla)** for interactivity
+- **HTML5** 
+- **CSS**
+- **JavaScript**
 
 ---
 
 ## 📂 Project Structure
 ```
-/project-folder
-│── index.html        # Main HTML file
-│── style.css         # Stylesheet
-│── script.js         # JavaScript functionality
-└── README.md         # Project documentation
+Testimonials-Slider/
+│── index.html  
+│── style.css 
+│── script.js  
 ```
 
----
-
-## 🚀 Getting Started
-
-### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/your-username/testimonial-slider.git
-```
-
-### 2️⃣ Open the project folder
-```bash
-cd testimonial-slider
-```
-
-### 3️⃣ Open in browser
-Simply open `index.html` in your preferred browser.
-
----
-
-## 📸 Preview
-![Preview Screenshot](https://via.placeholder.com/800x400?text=Testimonial+Slider+Preview)
-
----
 
 ## 📱 Responsiveness
 - **Mobile:** 1 testimonial per view
 - **Tablet & Desktop:** 2 testimonials per view
 - Fully responsive for all screen sizes
 
----
+## 🚀 How to Use
 
-## ✨ Future Enhancements
-- Add drag animation for swipe movement
-- Integrate with a backend for dynamic testimonial loading
-- Add fade animation option
+1. Clone this repo or Download ZIP.
+2. Open `index.html` in any modern browser.
+3. Customize images, text, and styles as per your project needs.
+4. 
 
----
-
-## 📜 License
-This project is open-source and free to use for educational and personal purposes.
 
 ---
 
-💡 *Built as part of a Web Developer Internship task.*
+## 📌 License
+
+This project is open-source and available under the [MIT License](LICENSE).
+
+---
+
+## 👨‍💻 Author
+**Sheeraz Ahmed**  
+Frontend Web Developer  
+📫 [LinkedIn](https://www.linkedin.com/in/sheeraz-ahmed-28317436b/) | [GitHub](https://github.com/sheeraz-engineer)
+
+
+
+
+---
+
+⭐️ Don't forget to star this repo if you found it helpful!
